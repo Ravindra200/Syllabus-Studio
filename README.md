@@ -16,7 +16,7 @@ Uploaded file contents are ignored by git. The `storage/uploads/` directory itse
 # Syllabus Studio
 
 <p align="center">
-  <img src="Images/logo.png" width="850" alt="Syllabus Studio Banner">
+  <img src="Images/logo.png" width="500" alt="Syllabus Studio Banner">
 </p>
 
 <p align="center">
