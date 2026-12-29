@@ -13,6 +13,35 @@ AI Study Studio is a professional open-source application for organizing study m
 
 Uploaded file contents are ignored by git. The `storage/uploads/` directory itself is kept.
 
+# Syllabus Studio
+
+<p align="center">
+  <img src="images/banner.png" width="850" alt="Syllabus Studio Banner">
+</p>
+
+<p align="center">
+  <strong>Transform Your Syllabus Into Exam-Ready Study Material</strong>
+</p>
+
+<p align="center">
+  AI-powered notes, important questions, answers and MCQs.
+</p>
+
+---
+
+## Screenshots
+
+### Dashboard
+![Dashboard](images/dashboard.png)
+
+### AI Notes Generation
+![AI Notes](images/notes.png)
+
+### Important Questions
+![Important Questions](images/questions.png)
+
+---
+
 ## Prerequisites
 
 - Node.js 20 or newer, with npm
