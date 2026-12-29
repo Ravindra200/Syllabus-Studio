@@ -32,10 +32,10 @@ Uploaded file contents are ignored by git. The `storage/uploads/` directory itse
 ## Screenshots
 
 ### Dashboard
-![Dashboard](Images/dashboard.png)
+![Dashboard](Images/Dashboard.png)
 
 ### Important Questions
-![Upload and open syllabus](Images/Upload-syllabus.png)
+![Upload and open syllabus](Images/Uploade-syllabus.png)
 
 ### AI Notes Generation
 ![AI Notes](Images/My-Notes.png)
