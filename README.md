@@ -34,7 +34,7 @@ Uploaded file contents are ignored by git. The `storage/uploads/` directory itse
 ### Dashboard
 ![Dashboard](Images/Dashboard.png)
 
-### Important Questions
+### Upload and open syllabus
 ![Upload and open syllabus](Images/Uploade-syllabus.png)
 
 ### AI Notes Generation
