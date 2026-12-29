@@ -16,7 +16,7 @@ Uploaded file contents are ignored by git. The `storage/uploads/` directory itse
 # Syllabus Studio
 
 <p align="center">
-  <img src="images/logo.png" width="850" alt="Syllabus Studio Banner">
+  <img src="Images/logo.png" width="850" alt="Syllabus Studio Banner">
 </p>
 
 <p align="center">
@@ -32,16 +32,16 @@ Uploaded file contents are ignored by git. The `storage/uploads/` directory itse
 ## Screenshots
 
 ### Dashboard
-![Dashboard](images/dashboard.png)
+![Dashboard](Images/dashboard.png)
 
 ### Important Questions
-![Upload and open syllabus](images/Upload-syllabus.png)
+![Upload and open syllabus](Images/Upload-syllabus.png)
 
 ### AI Notes Generation
-![AI Notes](images/My-Notes.png)
+![AI Notes](Images/My-Notes.png)
 
 ### Important Questions
-![Important Questions](images/Study-workspace.png)
+![Important Questions](Images/Study-workspace.png)
 
 ---
 
